@@ -1,0 +1,1 @@
+[usadba.bymind.ru](http://usadba.bymind.ru)
